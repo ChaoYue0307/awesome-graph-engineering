@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#-resource-directory"><img alt="620 curated resources" src="https://img.shields.io/badge/resources-620-9d7dff?style=flat-square"></a>
+  <a href="#-resource-directory"><img alt="619 curated resources" src="https://img.shields.io/badge/resources-619-9d7dff?style=flat-square"></a>
   <a href="https://github.com/ChaoYue0307/awesome-graph-engineering/actions/workflows/quality.yml"><img alt="Quality checks" src="https://img.shields.io/github/actions/workflow/status/ChaoYue0307/awesome-graph-engineering/quality.yml?branch=main&style=flat-square&label=quality"></a>
   <a href="https://doi.org/10.5281/zenodo.23617107"><img alt="DOI 10.5281/zenodo.23617107" src="https://zenodo.org/badge/DOI/10.5281/zenodo.23617107.svg"></a>
   <a href="https://huggingface.co/datasets/cy0307/awesome-graph-engineering"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/%F0%9F%A4%97-dataset-FFD21E?style=flat-square"></a>
@@ -58,16 +58,16 @@ Here, **graph engineering** means engineering graph-structured **AI-agent system
 
 <table>
   <tr>
-    <td align="center"><strong>620</strong><br><sub>curated resources</sub></td>
+    <td align="center"><strong>619</strong><br><sub>curated resources</sub></td>
     <td align="center"><strong>11</strong><br><sub>directory sections</sub></td>
     <td align="center"><strong>9</strong><br><sub>design layers</sub></td>
     <td align="center"><strong>249</strong><br><sub>distinct sources</sub></td>
   </tr>
   <tr>
-    <td align="center"><strong>298</strong><br><sub>papers &amp; preprints</sub></td>
+    <td align="center"><strong>297</strong><br><sub>papers &amp; preprints</sub></td>
     <td align="center"><strong>149</strong><br><sub>tools, docs &amp; standards</sub></td>
     <td align="center"><strong>40</strong><br><sub>benchmarks &amp; datasets</sub></td>
-    <td align="center"><strong>351</strong><br><sub>published in 2026</sub></td>
+    <td align="center"><strong>350</strong><br><sub>published in 2026</sub></td>
   </tr>
 </table>
 
@@ -173,7 +173,7 @@ The resource directory prioritizes primary research, official documentation, mai
 
 <!-- CORPUS_BREAKDOWN_START -->
 
-**Corpus composition:** 620 resources drawn from 249 distinct sources. By evidence label: 144 peer-reviewed research, 108 practitioner analysis, 154 research preprints, 71 official documentation, 65 maintained OSS projects, 40 benchmarks or datasets, 13 industry standards, 14 community resources, 11 books or courses. 351 entries were published or materially updated in 2026.
+**Corpus composition:** 619 resources drawn from 249 distinct sources. By evidence label: 144 peer-reviewed research, 108 practitioner analysis, 153 research preprints, 71 official documentation, 65 maintained OSS projects, 40 benchmarks or datasets, 13 industry standards, 14 community resources, 11 books or courses. 350 entries were published or materially updated in 2026.
 
 <!-- CORPUS_BREAKDOWN_END -->
 
@@ -193,7 +193,7 @@ Use the [interactive Resource Atlas](https://chaoyue0307.github.io/awesome-graph
 - [Observability &amp; Cost](#observability--cost) — 39 resources
 - [Benchmarks &amp; Datasets](#benchmarks--datasets) — 51 resources
 - [Production Case Studies](#production-case-studies) — 39 resources
-- [Critiques &amp; Limits](#critiques--limits) — 62 resources
+- [Critiques &amp; Limits](#critiques--limits) — 61 resources
 
 ### Start Here
 
@@ -845,7 +845,6 @@ Use the [interactive Resource Atlas](https://chaoyue0307.github.io/awesome-graph
 | 📄 **[Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825)**<br><sub>Paper · Evaluation validity and reproducibility</sub> | **arXiv**<br><sub>arXiv · 2025</sub> | Audits agentic benchmarks against a checklist for task validity, outcome validity, and reporting, showing setup and reward flaws can under- or overestimate performance by up to 100% in relative terms. Documented cases: SWE-bench Verified accepts an incorrect patch because its test cases are insufficient, a trivial agent passes 38% of τ-bench tasks without knowing airline-ticketing rules, and an agent can score 100% on SWE-Lancer without resolving any task. Applying the checklist to CVE-Bench cut its overestimation by 33%.<br><sub><strong>Why:</strong> Practices for building agent benchmarks that measure what they claim, which most current agent evaluations do not.</sub> | **Research preprint**<br><sub>Observability &amp; cost</sub> |
 | 📐 **[Agentic Benchmark Checklist (ABC)](https://uiuc-kang-lab.github.io/agentic-benchmarks/)**<br><sub>Standard · Evaluation validity and reproducibility</sub> | **UIUC Kang Lab**<br><sub>UIUC Kang Lab · 2025</sub> | The checklist distilled from the benchmark-audit paper: criteria for task validity, outcome validity, and result reporting that a multi-agent evaluation must satisfy before its numbers mean anything. Useful as a rubric when a paper claims an orchestration topology caused a gain.<br><sub><strong>Why:</strong> A concrete checklist for auditing an agentic benchmark before believing a leaderboard built on it.</sub> | **Official documentation**<br><sub>Observability &amp; cost</sub> |
 | 📄 **[Rollout Cards: A Reproducibility Standard for Agent Research](https://arxiv.org/abs/2605.12131)**<br><sub>Paper · Evaluation validity and reproducibility</sub> | **arXiv**<br><sub>Charlie Masters, Ziyuan Liu, Stefano V. Albrecht · 2026</sub> | Audits 50 agent repositories and finds none disclose how many runs failed, errored, or were dropped alongside headline scores. Re-grading the same rollouts under different reporting rules moved scores by up to 20.9 points and sometimes inverted model rankings; proposes rollout cards that publish the full rollout record and drops manifest.<br><sub><strong>Why:</strong> A reproducibility standard for reporting agent runs, addressing the fact that most published runs cannot be replayed.</sub> | **Research preprint**<br><sub>Observability &amp; cost</sub> |
-| 📄 **[Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models](https://arxiv.org/abs/2606.19544)**<br><sub>Paper · LLM-as-judge and verification gates</sub> | **arXiv**<br><sub>Justin D. Norman, Michael U. Rivera, D. Alex Hughes · 2026</sub> | Roughly 541,000 judgments across 21 judge models from nine providers. Chance-corrected agreement collapses 33-41 points below raw exact match on MT-Bench, judge rankings move by up to 14 positions across benchmarks, and some deployed judges are simultaneously highly repeatable (&gt;0.95 test-retest) and severely position-biased. The core argument against trusting LLM judges as verification gates between agents.<br><sub><strong>Why:</strong> Distinguishes a judge that is consistent from a judge that is correct, which is the trap in scaling agent evaluation.</sub> | **Research preprint**<br><sub>Gates</sub> |
 | 📄 **[More Convincing, Not More Correct: Self-Play Reward Hacking of Reference-Free LLM Judges](https://arxiv.org/abs/2607.05904)**<br><sub>Paper · LLM-as-judge and verification gates</sub> | **arXiv**<br><sub>Chenyu Zhou · 2026</sub> | Shows reference-free judges score plausibility, not correctness: under self-play on GSM8K with Qwen3 policies, the judge's pass rate climbed 0.72 to 0.94 while anchor-verified accuracy stayed at 0.20. Forcing the judge to commit its own answer first cuts the false-positive rate from 0.719 to 0.012 — a cheap fix, and evidence that ungated critic agents inflate their own success.<br><sub><strong>Why:</strong> Self-play optimizing persuasiveness rather than correctness is the precise mechanism by which a judge gate degrades.</sub> | **Research preprint**<br><sub>Gates</sub> |
 | 📄 **[When Child Inherits: Modeling and Exploiting Subagent Spawn in Multi-Agent Networks](https://arxiv.org/abs/2605.08460)**<br><sub>Paper · Security amplification across edges</sub> | **arXiv**<br><sub>Ziwen Cai, Yihe Zhang, Xiali Hei · 2026</sub> | Treats subagent spawning as its own attack surface: inherited parent memory can carry malicious instructions, stale state, or unintended behavioral rules into fresh subagents. Catalogs insecure memory inheritance, weak resource controls, stale post-spawn state, and improper termination authority in current frameworks.<br><sub><strong>Why:</strong> Models subagent spawning as an attack surface, showing that delegation itself can be exploited.</sub> | **Research preprint**<br><sub>Handoffs</sub> |
 | ⚠️ **[Confused Deputy Attacks on Autonomous AI Agents](https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-confused-deputy-prompt-injection/)**<br><sub>Critique · Security amplification across edges</sub> | **Cloud Security Alliance Labs**<br><sub>Cloud Security Alliance Labs · 2026</sub> | Applies the classical confused-deputy vulnerability to agent delegation: when a caller agent induces a higher-privileged agent or MCP server to act on its behalf, credential delegation amplifies prompt injection far beyond chatbot-era impact. Explains why unscoped delegation edges quietly escalate privilege.<br><sub><strong>Why:</strong> The confused-deputy pattern applied to autonomous agents, where a privileged node acts on an unprivileged node's intent.</sub> | **Practitioner analysis**<br><sub>Handoffs</sub> |
