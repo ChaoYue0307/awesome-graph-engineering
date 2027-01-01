@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="#-resource-directory"><img alt="698 curated resources" src="https://img.shields.io/badge/resources-698-9d7dff?style=flat-square"></a>
+  <a href="#-resource-directory"><img alt="699 curated resources" src="https://img.shields.io/badge/resources-699-9d7dff?style=flat-square"></a>
   <a href="https://github.com/ChaoYue0307/awesome-graph-engineering/actions/workflows/quality.yml"><img alt="Quality checks" src="https://img.shields.io/github/actions/workflow/status/ChaoYue0307/awesome-graph-engineering/quality.yml?branch=main&style=flat-square&label=quality"></a>
   <a href="https://doi.org/10.5281/zenodo.23617107"><img alt="DOI 10.5281/zenodo.23617107" src="https://zenodo.org/badge/DOI/10.5281/zenodo.23617107.svg"></a>
   <a href="https://huggingface.co/datasets/cy0307/awesome-graph-engineering"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/%F0%9F%A4%97-dataset-FFD21E?style=flat-square"></a>
@@ -58,16 +58,16 @@ Here, **graph engineering** means engineering graph-structured **AI-agent system
 
 <table>
   <tr>
-    <td align="center"><strong>698</strong><br><sub>curated resources</sub></td>
+    <td align="center"><strong>699</strong><br><sub>curated resources</sub></td>
     <td align="center"><strong>11</strong><br><sub>directory sections</sub></td>
     <td align="center"><strong>9</strong><br><sub>design layers</sub></td>
     <td align="center"><strong>260</strong><br><sub>distinct sources</sub></td>
   </tr>
   <tr>
-    <td align="center"><strong>359</strong><br><sub>papers &amp; preprints</sub></td>
+    <td align="center"><strong>360</strong><br><sub>papers &amp; preprints</sub></td>
     <td align="center"><strong>151</strong><br><sub>tools, docs &amp; standards</sub></td>
     <td align="center"><strong>47</strong><br><sub>benchmarks &amp; datasets</sub></td>
-    <td align="center"><strong>429</strong><br><sub>published in 2026</sub></td>
+    <td align="center"><strong>430</strong><br><sub>published in 2026</sub></td>
   </tr>
 </table>
 
@@ -173,7 +173,7 @@ The resource directory prioritizes primary research, official documentation, mai
 
 <!-- CORPUS_BREAKDOWN_START -->
 
-**Corpus composition:** 698 resources drawn from 260 distinct sources. By evidence label: 155 peer-reviewed research, 116 practitioner analysis, 204 research preprints, 72 official documentation, 66 maintained OSS projects, 47 benchmarks or datasets, 13 industry standards, 14 community resources, 11 books or courses. 429 entries were published or materially updated in 2026.
+**Corpus composition:** 699 resources drawn from 260 distinct sources. By evidence label: 155 peer-reviewed research, 116 practitioner analysis, 205 research preprints, 72 official documentation, 66 maintained OSS projects, 47 benchmarks or datasets, 13 industry standards, 14 community resources, 11 books or courses. 430 entries were published or materially updated in 2026.
 
 <!-- CORPUS_BREAKDOWN_END -->
 
@@ -187,7 +187,7 @@ Use the [interactive Resource Atlas](https://chaoyue0307.github.io/awesome-graph
 - [Research Foundations](#research-foundations) — 181 resources
 - [Frameworks &amp; SDKs](#frameworks--sdks) — 62 resources
 - [Protocols &amp; Handoffs](#protocols--handoffs) — 53 resources
-- [State, Memory &amp; Artifacts](#state-memory--artifacts) — 40 resources
+- [State, Memory &amp; Artifacts](#state-memory--artifacts) — 41 resources
 - [Verification &amp; Evals](#verification--evals) — 43 resources
 - [Reliability &amp; Durable Execution](#reliability--durable-execution) — 45 resources
 - [Observability &amp; Cost](#observability--cost) — 43 resources
@@ -608,6 +608,7 @@ Use the [interactive Resource Atlas](https://chaoyue0307.github.io/awesome-graph
 | 📄 **[Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems](https://arxiv.org/abs/2611.41382)**<br><sub>Paper · Cross-agent memory semantics</sub> | **arXiv**<br><sub>Maryem Jlassi, Hadi Hasan, Ali Chehab · 2026</sub> | Introduces the Conflict Resolution Tracer, a deterministic middleware with no LLM calls that handles contradictory writes to shared multi-agent memory through a fixed pipeline of provenance validation, oscillation detection, per-path locking, evidence-based arbitration, and immutable lineage tracking. Competing claims are scored from recency, middleware-verified evidence confidence, and domain-specific historical trust, with agent-reported confidence excluded; when claims are insufficiently distinguishable it abstains and keeps both alternatives. Against last-write-wins on three benchmarks, it improves selective accuracy on every one, significantly only on the synthetic multi-agent memory benchmark, and lowers the incorrect-overwrite rate by 67.8% and 45.3% on two of them while deciding fewer cases, an explicit precision-coverage trade-off.<br><sub><strong>Why:</strong> Gives a concrete alternative to last-write-wins for shared agent state: deterministic arbitration that ignores self-reported confidence and keeps disputed values instead of silently overwriting them.</sub> | **Research preprint**<br><sub>State</sub> |
 | 📄 **[RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems](https://arxiv.org/abs/2612.17124)**<br><sub>Paper · Role-owned memory</sub> | **AAAI 2027**<br><sub>Yuanyuan Liu, Zhenbo Fu, Chaoyi Chen, Qiange Wang, Yanfeng Zhang · 2026</sub> | Organizes multi-agent memory around the role that produced each record instead of task- or episode-level histories. Agent-produced records sit in owner-specific raw memory pools, collaboration traces are represented as a SegmentGraph, and recurring patterns evolve into private, pairwise, and subteam insights. Complete raw records are directly accessible only to their owners, while graph-hop retrieval exposes controlled graph views and scoped insights for role-aware memory augmentation. On MARBLE/MultiAgentBench and G-Memory it reaches the highest overall average score, 67.94, 5.69 points above the strongest baseline, and gives the best result in eight of nine framework-task settings under AutoGen, DyLAN, and MacNet while keeping favorable runtime-token trade-offs.<br><sub><strong>Why:</strong> Informs where memory boundaries sit in an agent organization: raw records stay directly accessible only to the producing role, while other roles draw on shared collaboration history through controlled graph views and scoped insights.</sub> | **Peer-reviewed research**<br><sub>State</sub> |
 | 📄 **[TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed](https://arxiv.org/abs/2612.14219)**<br><sub>Paper · Concurrent workspace merging</sub> | **arXiv**<br><sub>Yiying Zhang, Yutong Huang · 2026</sub> | Addresses the consistency and contention problems of running concurrent sub-agents and humans in one computer workspace: each agent task, and each human, runs in an isolated virtualized environment forked from a unified base workspace, and the separate work is then merged. Merging uses validated replay, which re-executes an agent's cheap tool calls on the latest committed workspace and reuses each recorded model reply whose rebuilt input is unchanged, calling the model again only where the input changed. On 40 task groups from OSWorld, WorkBench, AppWorld, TerminalBench, and WebArena it outperforms serial execution by 32% on average and existing solutions by up to 61%, while producing results as correct as serial execution.<br><sub><strong>Why:</strong> Offers a merge discipline for parallel agents sharing mutable state: isolate each worker in a fork, then commit by replaying cheap tool calls against the latest committed state while reusing unchanged model calls.</sub> | **Research preprint**<br><sub>State</sub> |
+| 📄 **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)**<br><sub>Paper · Scoped multi-user memory</sub> | **arXiv**<br><sub>Yunzhe Wang, Mesut Erhan Unal, Sheng Zhang, Shabnam Ghadar, Peng Tang · 2026</sub> | Introduces MixUA, a memory system that distills independent user-agent trajectories into lessons and assigns each lesson to a user-agent pair, user, agent, or global scope according to whom it benefits and what it may disclose. It also introduces CrossLearnBench, which pairs established agent tasks with user preferences and privacy probes. With five users and seven agents, pass rates rise by up to 16 points over no memory and 5 points over a single global memory, up to 90% of stated preferences are retained, and at most 0.02% of privacy probes find a planted private fact in a forbidden scope. No code or dataset has been released yet.<br><sub><strong>Why:</strong> Informs how to partition shared state when several users and agents write to the same memory: pick a scope for each lesson from who can use it and what it may reveal, instead of choosing between fully isolated and fully global stores.</sub> | **Research preprint**<br><sub>State</sub> |
 
 ### Verification &amp; Evals
 
